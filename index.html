@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Cocktail Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Trouve ton cocktail idéal 🍸</h1>
+
+    <h2>Choisis tes préférences :</h2>
+
+    <div class="options">
+        <h3>Type de gin</h3>
+        <label><input type="checkbox" value="floral"> Floral</label><br>
+        <label><input type="checkbox" value="epice"> Épicé</label><br>
+        <label><input type="checkbox" value="fort"> Fort</label><br>
+        <label><input type="checkbox" value="leger"> Léger</label><br>
+        <label><input type="checkbox" value="sansAlcool"> Sans alcool</label><br>
+    </div>
+
+    <button onclick="getCocktail()">Voir mon cocktail parfait</button>
+
+    <h2 id="result"></h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
